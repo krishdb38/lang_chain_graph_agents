@@ -1,0 +1,26 @@
+[project]
+name = "lang-chain-graph-agents"
+version = "0.1.0"
+description = "Learning workspace for LangChain, LangGraph, agents, and Hugging Face examples."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel",
+    "jupyterlab",
+    "langchain",
+    "langchain-community",
+    "langchain-huggingface",
+    "langchain-openai",
+    "langfuse>=4.7.1",
+    "langgraph",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = [
+    "ruff",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
