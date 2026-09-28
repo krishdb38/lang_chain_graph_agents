@@ -5,16 +5,27 @@ description = "Learning workspace for LangChain, LangGraph, agents, and Hugging 
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "chromadb>=1.5.9",
     "datasets>=4.8.5",
+    "iprogress>=0.4",
     "ipykernel",
     "jupyterlab",
     "langchain",
+    "langchain-chroma>=1.1.0",
     "langchain-community",
     "langchain-huggingface",
     "langchain-openai",
+    "langchain-text-splitters>=1.1.2",
+    "langchainhub>=0.1.21",
     "langfuse>=4.7.1",
     "langgraph",
+    "llama-index>=0.14.22",
+    "llama-index-core>=0.14.22",
+    "llama-index-retrievers-bm25>=0.7.1",
     "python-dotenv",
+    "rank-bm25>=0.2.2",
+    "smolagents>=1.26.0",
+    "tiktoken>=0.13.0",
 ]
 
 [dependency-groups]
